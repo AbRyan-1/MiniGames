@@ -6,16 +6,17 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Pick Game (1,2,3):\n1.Number Guesser\n2.Rock Paper Scissiors\n3.Guess the number");
         int pickedGame = scanner.nextInt();
-
-        if(pickedGame == 1){
+    switch(pickedGame){
+        case 1:
             NumberGuesserPicked();
-        }
-        else if(pickedGame == 2){
+            break;
+        case 2:
             RockPaperScissorsPicked();
-        }
-        else {
+            break;
+        default:
             GuessTheNumberPicked();
-        }
+    }
+
         scanner.close();
     }
 
